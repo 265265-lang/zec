@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.27.1",
-  "zip": "https://raw.githubusercontent.com/265265-lang/zec/main/www-2026.11.27.1.zip",
-  "sha256": "87f2396563cf741864c196ad9618d874bfd999582eac2751faa83167b26137a8",
-  "notes": "首次在线更新：3D 鲸鱼、朗读修复、通知诊断、在线更新",
-  "createdAt": "2026-11-27T08:07:03.905Z"
+  "version": "2026.11.27.2",
+  "zip": "https://raw.githubusercontent.com/265265-lang/zec/main/www-2026.11.27.2.zip",
+  "sha256": "0a2e8a7baea99c9532efde4e4334af98eeab716eab6dc08a8ac267a7170aa724",
+  "notes": "最近对话 + 教师模式（Qwen3-Max 详细讲解、单独计费）",
+  "createdAt": "2026-11-27T09:26:28.262Z"
 }
