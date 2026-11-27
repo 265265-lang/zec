@@ -1,7 +1,8 @@
 {
-  "version": "2026.11.27.2",
-  "zip": "https://raw.githubusercontent.com/265265-lang/zec/main/www-2026.11.27.2.zip",
-  "sha256": "0a2e8a7baea99c9532efde4e4334af98eeab716eab6dc08a8ac267a7170aa724",
-  "notes": "最近对话 + 教师模式（Qwen3-Max 详细讲解、单独计费）",
-  "createdAt": "2026-11-27T09:26:28.262Z"
+  "version": "2026.11.27.3",
+  "minApp": "1.11.0",
+  "zip": "https://raw.githubusercontent.com/265265-lang/zec/main/www-2026.11.27.3.zip",
+  "sha256": "b0aaa6a2ae3896915c6b4d604618d931075269c325e2a39ddd95cac3b60d6c62",
+  "notes": "电专助手支持发图片识图；聊天记录里保存小缩略图",
+  "createdAt": "2026-11-27T13:10:09.402Z"
 }
