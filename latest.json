@@ -1,8 +1,8 @@
 {
-  "version": "2026.11.28.1",
+  "version": "2026.11.28.2",
   "minApp": "1.11.0",
-  "zip": "https://raw.githubusercontent.com/265265-lang/zec/main/www-2026.11.28.1.zip",
-  "sha256": "7ce5790649f3c5f9591d143d3e1ad87eed5302807a9d1eeca1eeb6928409c5c3",
-  "notes": "电专助手：公式与代码排版、默认 Qwen3-Max（可切速度优先）、识图更清晰；新增省电与通知排查指引",
-  "createdAt": "2026-11-28T03:51:46.030Z"
+  "zip": "https://raw.githubusercontent.com/265265-lang/zec/main/www-2026.11.28.2.zip",
+  "sha256": "add36a750432a37c9ae5fdf5ee6a087c1c20d99911dd54a225fce0d3347f6f02",
+  "notes": "电专助手：公式与步骤排版修复、回答可复制；错题本/学习计划与助手联动；串并联电路改为教材版式矢量图",
+  "createdAt": "2026-11-28T07:51:15.189Z"
 }
