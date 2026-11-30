@@ -1,8 +1,8 @@
 {
-  "version": "2026.11.28.2",
-  "minApp": "1.11.0",
-  "zip": "https://raw.githubusercontent.com/265265-lang/zec/main/www-2026.11.28.2.zip",
-  "sha256": "add36a750432a37c9ae5fdf5ee6a087c1c20d99911dd54a225fce0d3347f6f02",
-  "notes": "电专助手：公式与步骤排版修复、回答可复制；错题本/学习计划与助手联动；串并联电路改为教材版式矢量图",
-  "createdAt": "2026-11-28T07:51:15.189Z"
+  "version": "2026.11.28.6",
+  "minApp": "1.12.2",
+  "zip": "https://raw.githubusercontent.com/265265-lang/zec/main/www-2026.11.28.6.zip",
+  "sha256": "0343aa7dd2e1f55e3ee9fa194083125913bc5c5ad39c3335b4b525b1ef3115d5",
+  "notes": "电专助手：聊天图片可点开看大图；长按问题/回答/图片可复制、朗读、存错题；回答一键存错题并带上题面和照片；错题新增错误原因与正确思路字段",
+  "createdAt": "2026-11-30T08:37:54.560Z"
 }
