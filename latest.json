@@ -1,8 +1,8 @@
 {
-  "version": "2026.11.28.8",
+  "version": "2026.11.28.9",
   "minApp": "1.12.2",
-  "zip": "https://raw.githubusercontent.com/265265-lang/zec/main/www-2026.11.28.8.zip",
-  "sha256": "28c457ca43baf7d9700da6d32bcd9a69728ce76fc0b66cdb54e65b8e603440f8",
-  "notes": "活动开抢提醒：到点直接打开学校报名页；活动与课表/待办/其他活动时间冲突会先让你决定；错题详情里的公式按回答那套渲染，不再显示 LaTeX 源码",
-  "createdAt": "2026-12-06T13:54:12.841Z"
+  "zip": "https://raw.githubusercontent.com/265265-lang/zec/main/www-2026.11.28.9.zip",
+  "sha256": "4609f0bd17b2312c9bf81238d13cc05aefb818cc1fbdf35ccae363f9013b35e1",
+  "notes": "活动开始时间读取改用最靠前的那个：支持“12月9日（周三）19:00”、不带年份、全角冒号、“开展时间/时间”等写法，不再把结束或报名截止当成开始；卡片和详情新增“活动开始”一行",
+  "createdAt": "2026-12-06T14:38:59.011Z"
 }
